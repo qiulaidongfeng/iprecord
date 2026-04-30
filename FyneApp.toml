@@ -1,0 +1,7 @@
+[Details]
+Name = "ip_record"
+ID = "ip.record"
+Version = "0.1.0"
+
+[Migrations]
+fyneDo = true
